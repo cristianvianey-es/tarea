@@ -1,4 +1,5 @@
 @extends('layouts.app')
+{{-- Vista del catálogo: lista los libros guardados (modificación de prueba del traspaso) --}}
 
 @section('titulo', 'Catálogo de libros')
 
