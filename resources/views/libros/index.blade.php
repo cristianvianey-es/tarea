@@ -1,3 +1,4 @@
+{{-- Prueba del ciclo de actualizacion: git add, commit y push --}}
 @extends('layouts.app')
 {{-- Vista del catálogo: lista los libros guardados (modificación de prueba del traspaso) --}}
 
